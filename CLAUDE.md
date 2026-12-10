@@ -2,7 +2,7 @@
 
 ## 1. Project Overview
 - **Project Name**: COBA (*Cocokkan Outfit Sesuai Badan Anda*)
-- **Competition**: AI Innovation Challenge (AIC) COMPFEST in Collaboration with WIZ.AI
+- **Competition**: AI Innovation Challenge (AIC) COBA in Collaboration with WIZ.AI
 - **Track / Pillar**: Smart Commerce (Post-production fashion style-fit recommendation engine with real-time browser AR try-on)
 - **Primary SSOT Documentation**:
   - `MEMORY.md` — Architectural Decision Records (ADR-001 to ADR-012), Rules, and Complete Progress Log.

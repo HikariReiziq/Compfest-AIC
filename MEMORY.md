@@ -6,7 +6,7 @@
 ## 1. INFORMASI KOMPETISI & PROYEK INOVASI
 
 ### A. Metadata Kompetisi
-- **Nama Kompetisi**: AI Innovation Challenge (AIC) COMPFEST in Collaboration with WIZ.AI
+- **Nama Kompetisi**: AI Innovation Challenge (AIC) COBA in Collaboration with WIZ.AI
 - **Tema Utama**: *"AI for the Backbone of the Economy"* (Transformasi rantai nilai bisnis pasca-produksi primer di Indonesia)
 - **3 Pilar Solusi Wajib**:
   1. *Smart Manufacturing* (Pabrik): Pengolahan, efisiensi operasi pabrik, QC, pemeliharaan prediktif.
@@ -49,7 +49,7 @@
 | **Technical Meeting Penyisihan** | 18 Juli 2026 | Daring via Zoom |
 | **Periode Pengerjaan Penyisihan** | 17 Juni – 25 Agustus 2026 | Pengerjaan kode, Docker, proposal, & video |
 | **AIC Talks (Webinar Edukatif)** | 25 Juli 2026 | **Wajib hadir & isi presensi** (+1.5% Nilai Bonus) |
-| **DEADLINE SUBMISI PENYISIHAN** | **25 Agustus 2026 (23.55 WIB)** | **Batas akhir push GitHub & submit berkas di portal COMPFEST** |
+| **DEADLINE SUBMISI PENYISIHAN** | **25 Agustus 2026 (23.55 WIB)** | **Batas akhir push GitHub & submit berkas di portal COBA** |
 | **Periode Penjurian Penyisihan** | 27 Agustus – 8 September 2026 | Evaluasi proposal, repo, dan video oleh dewan juri |
 | **STANDBY DISCORD (Klarifikasi & Demo)** | **9 & 10 September 2026 (20.00 WIB)** | **KRUSIAL**: Tim wajib standby Discord. Panitia dapat meminta klarifikasi/jadwal live demo. **Wajib merespons maksimal dalam 2 jam!** |
 | **Pengumuman Finalis (Top 8)** | 11 September 2026 | Instagram `@coba` & Portal |

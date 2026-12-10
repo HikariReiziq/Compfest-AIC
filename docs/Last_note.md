@@ -7,7 +7,7 @@
 
 ## 1. STATUS KESIAPAN PROYEK & REKAPITULASI CAPAIAN
 
-Proyek **COBA** (*Cocokkan Outfit Sesuai Badan Anda*) adalah platform rekomendasi gaya busana pintar berbasis AI dan Augmented Reality (AR) 3D interaktif untuk pengembangan **AI Innovation Challenge (AIC) COMPFEST in Collaboration with WIZ.AI** pada pilar **Smart Commerce**.
+Proyek **COBA** (*Cocokkan Outfit Sesuai Badan Anda*) adalah platform rekomendasi gaya busana pintar berbasis AI dan Augmented Reality (AR) 3D interaktif untuk pengembangan **AI Innovation Challenge (AIC) COBA in Collaboration with WIZ.AI** pada pilar **Smart Commerce**.
 
 ### 🟢 YANG SUDAH SELESAI & TERUJI (Completed & Verified):
 
