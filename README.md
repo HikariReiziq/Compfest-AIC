@@ -5,12 +5,10 @@
 </p>
 
 <p align="center">
-  <strong>AI Innovation Challenge (AIC) COMPFEST 18 — Smart Commerce Track</strong><br>
   <em>Cocokkan Outfit Sesuai Badan Anda: Rekomendasi Gaya Busana Berbasis Karakter Personal dengan Validasi Visual 3D WebGL AR di Peramban.</em>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Competition-COMPFEST%2018%20AIC-8B5CF6?style=for-the-badge" alt="COMPFEST 18" />
   <img src="https://img.shields.io/badge/Track-Smart%20Commerce-EC4899?style=for-the-badge" alt="Smart Commerce Track" />
   <img src="https://img.shields.io/badge/Frontend-Next.js%2014%20|%20TailwindCSS%20|%20Three.js-000000?style=for-the-badge&logo=nextdotjs" alt="Next.js 14" />
   <img src="https://img.shields.io/badge/Backend-FastAPI%20|%20Python%203.10+-009688?style=for-the-badge&logo=fastapi" alt="FastAPI" />
@@ -127,7 +125,7 @@ Sektor *e-commerce fashion* di Indonesia mencakup lebih dari **73 juta pembeli d
 
 ## 4. Panduan Setup & Menjalankan Aplikasi Secara Lokal (Local Quickstart)
 
-Panduan ini disusun secara rinci agar **Panitia & Juri COMPFEST 18 AIC** dapat menjalankan seluruh sistem dengan mudah di komputer lokal.
+Panduan ini disusun secara rinci agar **pengembang dan penguji** dapat menjalankan seluruh sistem dengan mudah di komputer lokal.
 
 ### 📋 Persyaratan Sistem (Prerequisites)
 Pastikan perangkat Anda telah terpasang salah satu dari opsi berikut:
@@ -321,9 +319,9 @@ Compfest-AIC/
 │
 ├── docs/                        # Dokumentasi Teknis & Berkas Kompetisi
 │   ├── PRD.md                   # Product Requirements Document
-│   ├── Proposal.md              # Naskah Proposal Kompetisi AIC COMPFEST 18
+│   ├── Proposal.md              # Naskah Proposal Produk
 │   ├── QUESTIONNAIRE_ANALYSIS_FLOW.md # Alur Logika Analisis Kuesioner
-│   ├── competition/             # Rulebook & Panduan Teknis AIC
+│   ├── competition/             # Panduan Teknis & Spesifikasi
 │   └── assets/                  # Demo Video & Asset Dokumentasi
 │
 └── scripts/                     # Skrip Otomasi, Pengujian, & Pembuat Katalog
@@ -354,7 +352,7 @@ Seluruh data dan pustaka yang digunakan dalam proyek ini mematuhi lisensi riset 
 
 1. **Zero Persistent Storage (Stateless Biometrics)**: Sistem tidak menyimpan rekaman kamera mentah atau citra biometrik pengguna ke basis data persisten. Seluruh ekstraksi landmark diproses secara *client-side ephemeral session* dan langsung dibuang setelah sesi berakhir.
 2. **Kepatuhan Regulasi Indonesia**: Sesuai amanat **Undang-Undang Perlindungan Data Pribadi (UU PDP No. 27 Tahun 2022)** mengenai pemrosesan data spesifik/biometrik.
-3. **Anonimitas Submisi Kompetisi**: Seluruh kode sumber, metadata, dan dokumentasi mematuhi aturan penyamaran identitas institusi untuk menjaga objektivitas penjurian COMPFEST 18.
+3. **Anonimitas Submisi Kompetisi**: Seluruh kode sumber, metadata, dan dokumentasi mematuhi aturan penyamaran identitas institusi untuk menjaga objektivitas evaluasi.
 
 ---
 
@@ -372,6 +370,6 @@ Proyek ini menerapkan standar pesan commit terstruktur sesuai spesifikasi [Conve
 ---
 
 <p align="center">
-  <strong>Dikembangkan untuk AI Innovation Challenge (AIC) — COMPFEST 18</strong><br>
+  <strong>COBA — Smart AI & 3D AR Fashion Style Recommendation Engine</strong><br>
   <em>Innovating Smart Commerce through Human-Centric AI & AR Fashion Technology.</em>
 </p>
