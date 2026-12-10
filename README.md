@@ -142,8 +142,8 @@ Hanya memerlukan **satu perintah** di terminal pada direktori utama repositori:
 
 ```bash
 # 1. Clone repositori (jika belum)
-git clone https://github.com/HikariReiziq/Compfest-AIC.git
-cd Compfest-AIC
+git clone https://github.com/HikariReiziq/COBA.git
+cd COBA
 
 # 2. Siapkan file konfigurasi environment
 cp .env.example .env
@@ -168,7 +168,7 @@ Jika ingin menjalankan service backend dan frontend secara terpisah tanpa Docker
 #### Langkah 1: Menjalankan Backend FastAPI Server
 ```bash
 # Buka terminal pertama di direktori root project
-cd Compfest-AIC
+cd COBA
 
 # Buat dan aktifkan virtual environment Python
 python -m venv .venv
@@ -189,7 +189,7 @@ uvicorn server.app.main:app --host 0.0.0.0 --port 8000 --reload
 #### Langkah 2: Menjalankan Frontend Next.js Client
 ```bash
 # Buka terminal kedua di direktori client
-cd Compfest-AIC/client
+cd COBA/client
 
 # Install dependensi frontend
 npm install
@@ -272,7 +272,7 @@ curl -X POST "http://localhost:8000/api/v1/recommend" \
 ## 6. Struktur Direktori Proyek
 
 ```
-Compfest-AIC/
+COBA/
 ├── .env.example                 # Template konfigurasi environment variables
 ├── .gitignore                   # Aturan pengabaian file Git
 ├── .dockerignore                # Aturan pengabaian build context Docker

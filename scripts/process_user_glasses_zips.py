@@ -3,8 +3,8 @@ import zipfile
 import subprocess
 import shutil
 
-glasses_dir = r"c:\Users\hikar\Compfest-AIC\client\public\images\products\glasses"
-scratch_extract = r"c:\Users\hikar\Compfest-AIC\scratch\unpacked_glasses"
+glasses_dir = r"c:\Users\hikar\COBA\client\public\images\products\glasses"
+scratch_extract = r"c:\Users\hikar\COBA\scratch\unpacked_glasses"
 os.makedirs(scratch_extract, exist_ok=True)
 
 # Mapping zip files to descriptive names

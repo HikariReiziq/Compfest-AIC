@@ -1,4 +1,4 @@
-# CLAUDE PROJECT INSTRUCTIONS — COBA (COMPFEST 18 AIC)
+# CLAUDE PROJECT INSTRUCTIONS — COBA (COBA)
 
 ## 1. Project Overview
 - **Project Name**: COBA (*Cocokkan Outfit Sesuai Badan Anda*)

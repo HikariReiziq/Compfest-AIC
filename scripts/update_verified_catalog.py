@@ -639,9 +639,9 @@ catalog_data = {
 
 # Save to all target paths
 targets = [
-    "c:/Users/hikar/Compfest-AIC/ai_engine/data/catalog.json",
-    "c:/Users/hikar/Compfest-AIC/client/public/catalog.json",
-    "c:/Users/hikar/Compfest-AIC/client/public/images/products/catalog.json"
+    "c:/Users/hikar/COBA/ai_engine/data/catalog.json",
+    "c:/Users/hikar/COBA/client/public/catalog.json",
+    "c:/Users/hikar/COBA/client/public/images/products/catalog.json"
 ]
 
 for t in targets:

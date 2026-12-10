@@ -45,9 +45,9 @@
 
 ```powershell
 # Server tests (venv aktif di PATH):
-& { Set-Location C:\Users\hikar\Compfest-AIC\server; python -m pytest tests/ -q }
+& { Set-Location C:\Users\hikar\COBA\server; python -m pytest tests/ -q }
 # Client typecheck + build:
-& { Set-Location C:\Users\hikar\Compfest-AIC\client; npx tsc --noEmit; npm run build }
+& { Set-Location C:\Users\hikar\COBA\client; npx tsc --noEmit; npm run build }
 ```
 
 **Baseline saat penulisan plan:** `50 passed, 2 failed` — `test_recommend_endpoint_jackets` (recommender memetakan unknown subcat → "glasses", `recommender.py:167`) dan `test_catalog_endpoints` (4 field wajib `CatalogItemSchema` hilang di item katalog baru dari commit 9992b7e). Keduanya **pre-existing**, bukan hasil kerja session ini, tapi WAJIB hijau karena direktif user "pytest pass tanpa error".
@@ -64,7 +64,7 @@
 
 **Step 1:** Reproduksi RED:
 ```powershell
-& { Set-Location C:\Users\hikar\Compfest-AIC\server; python -m pytest tests/test_server.py::test_catalog_endpoints -q }
+& { Set-Location C:\Users\hikar\COBA\server; python -m pytest tests/test_server.py::test_catalog_endpoints -q }
 ```
 Expected: FAIL — `ValidationError: 4 validation errors for CatalogItemSchema` di `catalog.py:44`.
 
@@ -626,19 +626,19 @@ Commit: `docs: add questionnaire analysis flow documentation`.
 
 ### Task E1: Server 100% hijau
 ```powershell
-& { Set-Location C:\Users\hikar\Compfest-AIC\server; python -m pytest tests/ -q }
+& { Set-Location C:\Users\hikar\COBA\server; python -m pytest tests/ -q }
 ```
 Expected: **ALL PASSED** (52+ tests, termasuk 2 fix Fase A; TANPA env-failure — Gemini fallback dibuktikan test D1 tanpa key).
 
 ### Task E2: Client
 ```powershell
-& { Set-Location C:\Users\hikar\Compfest-AIC\client; npx tsc --noEmit; npm run build }
+& { Set-Location C:\Users\hikar\COBA\client; npx tsc --noEmit; npm run build }
 ```
 Expected: 0 error TypeScript, build 4/4 statis.
 
 ### Task E3: Docker + smoke API
 ```powershell
-& { Set-Location C:\Users\hikar\Compfest-AIC; docker compose up -d --build }
+& { Set-Location C:\Users\hikar\COBA; docker compose up -d --build }
 # lalu:
 curl -s http://localhost:8000/health
 curl -s -X POST http://localhost:8000/api/v1/analyze/landmarks -H "Content-Type: application/json" -d @server/tests/sample_payload.json   # + skin_lab & gender_features di file

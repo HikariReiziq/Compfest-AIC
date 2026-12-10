@@ -2,8 +2,8 @@ import os
 import json
 import re
 
-products_dir = r"c:\Users\hikar\Compfest-AIC\client\public\images\products"
-catalog_path = r"c:\Users\hikar\Compfest-AIC\ai_engine\data\catalog.json"
+products_dir = r"c:\Users\hikar\COBA\client\public\images\products"
+catalog_path = r"c:\Users\hikar\COBA\ai_engine\data\catalog.json"
 
 def clean_title(filename):
     name = os.path.splitext(filename)[0]

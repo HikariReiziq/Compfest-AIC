@@ -7,7 +7,7 @@
 
 ## 1. STATUS KESIAPAN PROYEK & REKAPITULASI CAPAIAN
 
-Proyek **COBA** (*Cocokkan Outfit Sesuai Badan Anda*) adalah platform rekomendasi gaya busana pintar berbasis AI dan Augmented Reality (AR) 3D interaktif untuk kompetisi **AI Innovation Challenge (AIC) COMPFEST in Collaboration with WIZ.AI** pada pilar **Smart Commerce**.
+Proyek **COBA** (*Cocokkan Outfit Sesuai Badan Anda*) adalah platform rekomendasi gaya busana pintar berbasis AI dan Augmented Reality (AR) 3D interaktif untuk pengembangan **AI Innovation Challenge (AIC) COMPFEST in Collaboration with WIZ.AI** pada pilar **Smart Commerce**.
 
 ### 🟢 YANG SUDAH SELESAI & TERUJI (Completed & Verified):
 
@@ -76,8 +76,8 @@ Berikut adalah daftar pekerjaan yang siap dilanjutkan pada sesi berikutnya atau 
 
 ## 4. STATUS ARTIFAK & DOKUMEN ACUAN (SSOT)
 
-- [x] [PRD.md](file:///c:/Users/hikar/Compfest-AIC/PRD.md): Terupdate dengan spesifikasi Dual-Mode Scan, 3-Pillar Justifications, dan Multi-Dim Analysis.
-- [x] [Proposal.md](file:///c:/Users/hikar/Compfest-AIC/Proposal.md): Terupdate dengan metodologi riset dataset (FairFace, CelebA, SCIN) dan kalibrasi iris 11,7 mm.
-- [x] [MEMORY.md](file:///c:/Users/hikar/Compfest-AIC/MEMORY.md): Terupdate dengan ADR-001 s/d ADR-018 dan status progres terbaru.
-- [x] [ERROR.md](file:///c:/Users/hikar/Compfest-AIC/ERROR.md): Seluruh kendala teknis (termasuk `GEMINI_API_KEY` casing) berstatus **RESOLVED**.
+- [x] [PRD.md](file:///c:/Users/hikar/COBA/PRD.md): Terupdate dengan spesifikasi Dual-Mode Scan, 3-Pillar Justifications, dan Multi-Dim Analysis.
+- [x] [Proposal.md](file:///c:/Users/hikar/COBA/Proposal.md): Terupdate dengan metodologi riset dataset (FairFace, CelebA, SCIN) dan kalibrasi iris 11,7 mm.
+- [x] [MEMORY.md](file:///c:/Users/hikar/COBA/MEMORY.md): Terupdate dengan ADR-001 s/d ADR-018 dan status progres terbaru.
+- [x] [ERROR.md](file:///c:/Users/hikar/COBA/ERROR.md): Seluruh kendala teknis (termasuk `GEMINI_API_KEY` casing) berstatus **RESOLVED**.
 - [x] `docs/plans/2026-08-23-face-analysis-overhaul.md`: Panduan implementasi teknis 4 fase lengkap.

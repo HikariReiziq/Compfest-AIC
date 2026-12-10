@@ -1,5 +1,5 @@
 # PROJECT MEMORY & ARCHITECTURAL LOG
-> **Single Source of Truth (SSOT)**: Arsitektur, Kepatuhan Regulasi Rulebook COMPFEST 18 AIC x WIZ.AI, dan Status Pengerjaan Proyek.
+> **Single Source of Truth (SSOT)**: Arsitektur, Kepatuhan Regulasi Rulebook COBA x WIZ.AI, dan Status Pengerjaan Proyek.
 
 ---
 
@@ -52,10 +52,10 @@
 | **DEADLINE SUBMISI PENYISIHAN** | **25 Agustus 2026 (23.55 WIB)** | **Batas akhir push GitHub & submit berkas di portal COMPFEST** |
 | **Periode Penjurian Penyisihan** | 27 Agustus – 8 September 2026 | Evaluasi proposal, repo, dan video oleh dewan juri |
 | **STANDBY DISCORD (Klarifikasi & Demo)** | **9 & 10 September 2026 (20.00 WIB)** | **KRUSIAL**: Tim wajib standby Discord. Panitia dapat meminta klarifikasi/jadwal live demo. **Wajib merespons maksimal dalam 2 jam!** |
-| **Pengumuman Finalis (Top 8)** | 11 September 2026 | Instagram `@compfest` & Portal |
+| **Pengumuman Finalis (Top 8)** | 11 September 2026 | Instagram `@coba` & Portal |
 | **Mentoring Babak Final** | 20 September 2026 | Daring via Zoom bersama mentor AI & Product Management |
 | **Technical Meeting Final** | 22 September 2026 | Daring via Zoom |
-| **Hackathon Babak Final (10 Jam)** | 26 September 2026 | Luring di Gedung Baru Fasilkom UI. Wajib push berkala per checkpoint. |
+| **Project Babak Final (10 Jam)** | 26 September 2026 | Luring di Gedung Baru Fasilkom UI. Wajib push berkala per checkpoint. |
 | **Live Pitching & Awarding Night** | 27 September 2026 | Luring di Gedung Baru Fasilkom UI |
 
 ---
@@ -105,14 +105,14 @@
 
 ### B. Video Proof of Work (PoW) — Maksimal 7 Menit
 - **Platform & Visibility**: YouTube, Status **Unlisted**.
-- **Format Judul**: `COMPFEST 18 AIC: PROOF OF WORK - [Nama Tim] - [Nama Proyek]`
+- **Format Judul**: `COBA: PROOF OF WORK - [Nama Tim] - [Nama Proyek]`
 - **Format Layar**: Double screen terminal (log backend/docker) + aplikasi web/UI berjalan, disertai timestamp waktu nyata.
 - **Aturan Editing**: **DILARANG KERAS MEMOTONG (CUT) VIDEO**. Hanya diperbolehkan percepat (*fast-forward*) saat proses *build/loading* dan *voice-over* penjelasan.
 - **Konten Wajib**: Menunjukkan alur program yang sudah bekerja maupun yang masih *buggy/belum sempurna* secara transparan. Semua fitur di video inovasi wajib ada di video PoW.
 
 ### C. Video Promosi Karya Inovasi — Maksimal 5 Menit
 - **Platform & Visibility**: YouTube, Status **Public**.
-- **Format Judul**: `COMPFEST 18 AIC: [Nama Tim] - [Nama Proyek]`
+- **Format Judul**: `COBA: [Nama Tim] - [Nama Proyek]`
 - **Spesifikasi Video**: Format MP4, Resolusi minimal 720p.
 - **Konten Wajib**: Storytelling proses perancangan, problem statement berbasis data, demonstrasi solusi, dan daya tarik komersial bagi pengguna baru maupun calon investor/stakeholder.
 
@@ -127,7 +127,7 @@
      - Alur pengembangan model tiap fitur (arsitektur, fine-tuning, evaluasi)
      - Alur integrasi model ke backend & frontend
      - Data-backed decision making (alasan teknis pemilihan model & stack)
-  5. Kesimpulan & Roadmap Pengembangan (Rencana iterasi saat Hackathon Final 10 Jam)
+  5. Kesimpulan & Roadmap Pengembangan (Rencana iterasi saat Project Final 10 Jam)
   6. **Bab Bonus (+3.5%)**:
      - *Business Value*: Model bisnis, analisis kelayakan pasar UMKM/retail fesyen.
      - *AI Governance & Ethics*: Regulasi UU PDP, mitigasi bias tubuh/kulit, transparansi data.
@@ -149,7 +149,7 @@
 
 ```
 ┌─────────────────────────────────────────────────────────────┬─────────┐
-│ Kriteria Penilaian Penyisihan AIC COMPFEST 18               │ Bobot   │
+│ Kriteria Penilaian Penyisihan AIC COBA               │ Bobot   │
 ├─────────────────────────────────────────────────────────────┼─────────┤
 │ 1. Implementasi Teknologi & Kematangan Arsitektur           │ 25.0%   │
 │    • Kesesuaian & efisiensi pemilihan tech stack            │         │
@@ -165,7 +165,7 @@
 │ 3. Kesiapan Minimum Viable Product (MVP) untuk Babak Final  │ 15.0%   │
 │    • Ruang lingkup tepat sesuai batas aturan penyisihan     │         │
 │    • Fungsionalitas inti cukup untuk dievaluasi             │         │
-│    • Fleksibilitas arsitektur untuk Hackathon 10 Jam        │         │
+│    • Fleksibilitas arsitektur untuk Project 10 Jam        │         │
 │    • Kesadaran tim atas area pengembangan lanjutan          │         │
 ├─────────────────────────────────────────────────────────────┼─────────┤
 │ 4. Video Promosi (Storytelling, Problem Solving, Pitch)     │ 15.0%   │
@@ -243,7 +243,7 @@
 - **[2026-08-20] ADR-006**: Pemilihan tech stack per fitur dengan alasan data-backed: (a) MediaPipe Pose+Face (Apache 2.0, client-side, zero latency) untuk ekstraksi landmark tubuh dan wajah. (b) OpenCV CIELAB + Google Monk Skin Tone scale untuk deteksi undertone (robust terhadap pencahayaan, explainable, zero heavy training). (c) ANSUR II calibrated ratios untuk klasifikasi bentuk tubuh yang ringan (< 1ms). (d) Random Forest untuk klasifikasi bentuk wajah (ringan, cepat, akurasi tinggi pada fitur geometris). (e) FashionCLIP + faiss-cpu untuk outfit recommendation (domain-optimized embeddings, sub-second search di 44K items). (f) Three.js + GLB untuk AR try-on aksesoris kacamata (standar industri WebGL, no plugin, 30+ FPS).
 - **[2026-08-20] ADR-007**: Rename proyek dari *FitWise AI* menjadi **COBA** (*Cocokkan Outfit Sesuai Badan Anda*) untuk mencerminkan fokus baru pada style-fit recommendation tanpa sizing.
 - **[2026-08-20] ADR-008**: Urutan prioritas pengerjaan MVP: (1) Classification pipeline (skin tone, face shape, body shape) karena komponen berisiko tertinggi dan core differentiator, (2) Recommendation engine, (3) Kuesioner + frontend, (4) AR aksesoris wajah, (5) Docker + mock + video. Prinsip: selesaikan komponen berisiko tertinggi lebih dulu.
-- **[2026-08-20] ADR-009**: Strategi AR hybrid untuk MVP penyisihan: (a) Aksesoris wajah (kacamata, topi) = PRIORITAS UTAMA AR karena face landmark 468 titik sangat presisi. (b) Pakaian ditampilkan sebagai kartu rekomendasi 2D (foto katalog), bukan AR overlay. (c) 3D jacket overlay = stretch goal untuk hackathon final karena masih ada masalah occlusion dan kalibrasi pose-to-mesh.
+- **[2026-08-20] ADR-009**: Strategi AR hybrid untuk MVP penyisihan: (a) Aksesoris wajah (kacamata, topi) = PRIORITAS UTAMA AR karena face landmark 468 titik sangat presisi. (b) Pakaian ditampilkan sebagai kartu rekomendasi 2D (foto katalog), bukan AR overlay. (c) 3D jacket overlay = stretch goal untuk Project final karena masih ada masalah occlusion dan kalibrasi pose-to-mesh.
 - **[2026-08-21] ADR-010**: Standardisasi & Verifikasi 100% Tautan Sumber Dataset & Repositori Terbuka. Seluruh dataset dan repositori pendukung (Google SCIN, Matt Groh Fitzpatrick17k, Penn State OpenLab ANSUR II, HuggingFace Polyvore-outfits, Kaggle Fashion Product Images, Three.js, MediaPipe) telah diaudit dan diverifikasi 100% aktif (HTTP 200 OK) serta bebas risiko lisensi komersial/redistribusi.
 - **[2026-08-21] ADR-011**: Pemilihan Output Top-4 Rekomendasi Terkurasi (*The 4 Style Archetypes*) dan Alur Kustomisasi Bertingkat (Aksesoris: Kacamata/Topi vs Pakaian: Baju/Jaket). Alasan: (1) Mengeliminasi *choice fatigue* / *choice paralysis* sesuai kaidah *Hick's Law*, (2) Mengelompokkan 4 varian gaya logis (#1 Perfect Match, #2 Safe Classic, #3 Bold Statement, #4 Modern Silhouette), (3) Model #1 otomatis terpasang (auto-attach) di WebGL dengan navigasi switch panah Kiri-Kanan yang ringan (< 10MB memory, 60 FPS).
 - **[2026-08-21] ADR-012**: Transisi dari Geometri Primitif Prosedural ke Aset 3D Fotorealistis (`.glb`/`.gltf`) & Head Occluder Mask. Evaluasi visual live webcam menunjukkan bahwa topi yang dibangun dari primitive mesh dasar Three.js (Sphere/Cylinder) terlihat kaku, artifisial, dan bertabrakan dengan rambut/dahi karena ketiadaan depth occlusion. Keputusan: (1) Mengadopsi aset 3D `.glb` bertekstur PBR dari sumber terbuka CC0 (Poly Pizza / Quaternius), (2) Mengintegrasikan Three.js `GLTFLoader` dengan *Head Occlusion Mesh* (invisible depth mask `colorWrite: false, depthWrite: true` berbasis MediaPipe 468 landmark) agar bagian dalam/belakang topi terpotong secara alami oleh kepala pengguna, (3) Menambahkan script otomatis `scripts/download_3d_assets.py` untuk mengunduh dan memvalidasi bundel aset 3D lokal.
@@ -272,7 +272,7 @@
 - [ ] Latar belakang memuat data faktual industri ritel/e-commerce Indonesia
 - [ ] Metodologi lengkap: alur dataset terbuka, arsitektur model per fitur, alur integrasi
 - [ ] Bagian *Data-backed Decision Making* menjelaskan alasan pemilihan teknologi
-- [ ] Bagian Kesimpulan memuat *Roadmap Hackathon Final 10 Jam*
+- [ ] Bagian Kesimpulan memuat *Roadmap Project Final 10 Jam*
 - [ ] **Bab Bonus (+3.5%)**: *Business Value* (model adopsi industri) & *AI Governance* (Responsible AI & UU PDP) lengkap
 - [ ] Total halaman $\le$ 20 halaman (di luar cover, daftar pustaka, lampiran)
 

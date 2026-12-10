@@ -1,7 +1,7 @@
 import json
 import re
 
-with open("c:/Users/hikar/Compfest-AIC/ai_engine/data/catalog.json", "r", encoding="utf-8") as f:
+with open("c:/Users/hikar/COBA/ai_engine/data/catalog.json", "r", encoding="utf-8") as f:
     catalog = json.load(f)
 
 # Group by subcategory/gender
@@ -43,7 +43,7 @@ for idx, it in enumerate(items):
 ts_content = "export const FALLBACK_CATALOG: RecommendationItem[] = " + json.dumps(fallback_items, indent=2, ensure_ascii=False) + ";\n"
 
 # Replace in client/src/lib/api.ts
-api_file = "c:/Users/hikar/Compfest-AIC/client/src/lib/api.ts"
+api_file = "c:/Users/hikar/COBA/client/src/lib/api.ts"
 with open(api_file, "r", encoding="utf-8") as f:
     content = f.read()
 

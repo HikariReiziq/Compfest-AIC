@@ -11,7 +11,7 @@ settings = get_settings()
 app = FastAPI(
     title=settings.APP_NAME,
     version=settings.VERSION,
-    description="Synchronous AI & AR Fashion Style Recommendation Engine for COMPFEST 18 AIC.",
+    description="Synchronous AI & AR Fashion Style Recommendation Engine for COBA.",
 )
 
 # CORS Middleware configuration

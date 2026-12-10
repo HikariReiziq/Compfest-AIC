@@ -8,7 +8,7 @@ import subprocess
 import time
 
 PORT = 8999
-BASE_DIR = r"c:\Users\hikar\Compfest-AIC"
+BASE_DIR = r"c:\Users\hikar\COBA"
 PUBLIC_DIR = os.path.join(BASE_DIR, "client", "public")
 PREVIEW_DIR = os.path.join(PUBLIC_DIR, "images", "products", "preview")
 SCRIPTS_DIR = os.path.join(BASE_DIR, "scripts")

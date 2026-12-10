@@ -652,7 +652,7 @@ catalog = {
     ]
 }
 
-target_path = r"c:\Users\hikar\Compfest-AIC\ai_engine\data\catalog.json"
+target_path = r"c:\Users\hikar\COBA\ai_engine\data\catalog.json"
 with open(target_path, "w", encoding="utf-8") as f:
     json.dump(catalog, f, indent=2, ensure_ascii=False)
 

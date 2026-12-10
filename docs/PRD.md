@@ -1,7 +1,7 @@
 # PRD — COBA (Cocokkan Outfit Sesuai Badan Anda)
 
 > **Product Requirements Document (PRD)**
-> Status: Production-Ready Baseline (Penyisihan AIC COMPFEST 18)  
+> Status: Production-Ready Baseline (Penyisihan AIC COBA)  
 > Fokus Inovasi: AI Rekomendasi Busana Berbasis Karakter Personal (Skin Undertone, Body Shape, Face Shape, Occasion) + AR Visual Validation  
 > *Catatan Scope: Fitur rekomendasi ukuran (sizing calibration) telah sepenuhnya dihapus sesuai ADR-005.*
 
